@@ -30,9 +30,10 @@
 
 # Landkreis Freyung-Grafenau (FRG)
 - name: Rachelsee
-  # Station: Rachelsee
-  # HINWEIS: URL wirkt unplausibel (verweist auf Rottachsee). Bitte prüfen.
-  url: https://www.gkd.bayern.de/de/seen/wassertemperatur/passau/rachelsee-17411955
+  # Station: Rachelsee KFM
+  # HINWEIS: Kampagnen-/Tiefenprofil-Messstelle (Wassertemperatur je Wassertiefe,
+  # nur zeitweise Messungen). Dieses Tabellenformat wird vom Scraper derzeit nicht unterstützt.
+  url: https://www.gkd.bayern.de/de/seen/wassertemperatur/passau/rachelsee-kfm-17411955/messwerte
   entity_id: rachelsee_frg
   source:
     type: gkd_bayern
@@ -48,6 +49,8 @@
 # Landkreis Landsberg am Lech (LL)
 - name: Ammersee
   # Station: Ammerseeboje
+  # HINWEIS: Kampagnen-/Tiefenprofil-Messstelle (Wassertemperatur je Wassertiefe,
+  # nur zeitweise Messungen). Dieses Tabellenformat wird vom Scraper derzeit nicht unterstützt.
   url: https://www.gkd.bayern.de/de/seen/wassertemperatur/isar/ammerseeboje-16601050/messwerte
   entity_id: ammersee_ammerseeboje_ll
   source:
@@ -77,15 +80,19 @@
 
 # Landkreis Oberallgäu (OA)
 - name: Engeratsgundsee
-  # Station: Engeratsgundsee
-  url: https://www.gkd.bayern.de/de/seen/wassertemperatur/iller_lech/engeratsgundsee-11422003/messwerte
+  # Station: Engeratsgundsee KFM
+  # HINWEIS: Kampagnen-/Tiefenprofil-Messstelle (Wassertemperatur je Wassertiefe,
+  # nur zeitweise Messungen). Dieses Tabellenformat wird vom Scraper derzeit nicht unterstützt.
+  url: https://www.gkd.bayern.de/de/seen/wassertemperatur/iller_lech/engeratsgundsee-kfm-11422003/messwerte
   entity_id: engeratsgundsee_oa
   source:
     type: gkd_bayern
 
 - name: Laufbichelsee
-  # Station: Laufbichelsee
-  url: https://www.gkd.bayern.de/de/seen/wassertemperatur/iller_lech/laufbichelsee-11422006/messwerte
+  # Station: Laufbichelsee KFM
+  # HINWEIS: Kampagnen-/Tiefenprofil-Messstelle (Wassertemperatur je Wassertiefe,
+  # nur zeitweise Messungen). Dieses Tabellenformat wird vom Scraper derzeit nicht unterstützt.
+  url: https://www.gkd.bayern.de/de/seen/wassertemperatur/iller_lech/laufbichelsee-kfm-11422006/messwerte
   entity_id: laufbichelsee_oa
   source:
     type: gkd_bayern
@@ -147,6 +154,13 @@
   # Station: Seegatterl
   url: https://www.gkd.bayern.de/de/seen/wassertemperatur/isar/seegatterl-18486509/messwerte
   entity_id: weitsee_ts
+  source:
+    type: gkd_bayern
+
+- name: Klostersee
+  # Station: Seeon
+  url: https://www.gkd.bayern.de/de/seen/wassertemperatur/isar/seeon-18472005/messwerte
+  entity_id: klostersee_ts
   source:
     type: gkd_bayern
 
@@ -785,13 +799,6 @@
   source:
     type: gkd_bayern
 
-- name: Hafenlohr
-  # Station: Breitfurt
-  url: https://www.gkd.bayern.de/de/fluesse/wassertemperatur/main_unten/breitfurt-24561303/messwerte
-  entity_id: hafenlohr_msp
-  source:
-    type: gkd_bayern
-
 # Main-Taunus-Kreis (MTK, HE)
 - name: Main
   # Station: Wertheim
@@ -1105,6 +1112,13 @@
   # Station: Bad Aibling Willinger Brücke
   url: https://www.gkd.bayern.de/de/fluesse/wassertemperatur/isar/bad-aibling-willinger-bruecke-18205985/messwerte
   entity_id: mangfall_bad_aibling_willinger_bruecke_ro
+  source:
+    type: gkd_bayern
+
+- name: Mangfall
+  # Station: Rosenheim
+  url: https://www.gkd.bayern.de/de/fluesse/wassertemperatur/isar/rosenheim-18209000/messwerte
+  entity_id: mangfall_rosenheim_ro
   source:
     type: gkd_bayern
 
