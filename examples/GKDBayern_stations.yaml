@@ -196,7 +196,6 @@
 # Stadt Amberg (AM)
 - name: Vils
   # Station: Amberg
-  # HINWEIS: URL enthält doppelt ".../messwerte/messwerte" – bitte prüfen.
   url: https://www.gkd.bayern.de/de/fluesse/wassertemperatur/naab_regen/amberg-14604002/messwerte
   entity_id: vils_am
   source:
@@ -469,7 +468,7 @@
 
 - name: Loisach
   # Station: Eschenlohe Brücke
-  url: https://www.gkd.bayern.de/de/fluesse/wassertemperatur/isar/eschenlohe-bruecke-16404106
+  url: https://www.gkd.bayern.de/de/fluesse/wassertemperatur/isar/eschenlohe-bruecke-16404106/messwerte
   entity_id: loisach_eschenlohe_bruecke_gap
   source:
     type: gkd_bayern

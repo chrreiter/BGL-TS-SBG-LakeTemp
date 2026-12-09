@@ -32,12 +32,26 @@ bgl_ts_sbg_laketemp:
           station_id: "5250"
 
     # SWATER Hallstätter See
+    - name: Hallstätter See - Lahn
+      entity_id: hallstaetter_see_lahn
+      source:
+        type: hydro_ooe
+        options:
+          station_id: "4130"
     - name: Hallstätter See - Steeg (Bootshütte)
       entity_id: hallstaetter_see_steeg_bootshuette
       source:
         type: hydro_ooe
         options:
           station_id: "4190"
+
+    # SWATER Holzöstersee
+    - name: Holzöstersee - Holzöster
+      entity_id: holzoestersee_holzoester
+      source:
+        type: hydro_ooe
+        options:
+          station_id: "1230"
 
     # SWATER Mondsee
     - name: Mondsee - Limnolog. Institut
@@ -174,14 +188,6 @@ bgl_ts_sbg_laketemp:
         type: hydro_ooe
         options:
           station_id: "3750"
-
-    # SWATER Aubach
-    - name: Aubach - RHB Hoeft Aubach
-      entity_id: aubach_rhb_hoeft_aubach
-      source:
-        type: hydro_ooe
-        options:
-          station_id: "3535"
 
     # SWATER Aurach
     - name: Aurach - Aurachkirchen
@@ -704,8 +710,8 @@ bgl_ts_sbg_laketemp:
           station_id: "2860"
 
     # SWATER Piessling
-    - name: Piessling - Roleithen
-      entity_id: piessling_roleithen
+    - name: Piessling - Roßleithen
+      entity_id: piessling_rossleithen
       source:
         type: hydro_ooe
         options:
@@ -724,12 +730,6 @@ bgl_ts_sbg_laketemp:
         type: hydro_ooe
         options:
           station_id: "2810"
-    - name: Pram - RHB Altmannsdorf
-      entity_id: pram_rhb_altmannsdorf
-      source:
-        type: hydro_ooe
-        options:
-          station_id: "2807"
     - name: Pram - Taufkirchen
       entity_id: pram_taufkirchen
       source:
@@ -896,12 +896,6 @@ bgl_ts_sbg_laketemp:
           station_id: "8580"
 
     # SWATER Stillbach
-    - name: Stillbach - RHB Stillbach
-      entity_id: stillbach_rhb_stillbach
-      source:
-        type: hydro_ooe
-        options:
-          station_id: "3662"
     - name: Stillbach - Still
       entity_id: stillbach_still
       source:
@@ -1000,16 +994,16 @@ bgl_ts_sbg_laketemp:
         type: hydro_ooe
         options:
           station_id: "3690"
-    - name: Trattnach - HWR-Becken Leithen (Ausfluss)
-      entity_id: trattnach_hwr_becken_leithen_ausfluss
+    - name: Trattnach - RHB Leithen (Ausfluss)
+      entity_id: trattnach_rhb_leithen_ausfluss
       source:
         type: hydro_ooe
         options:
           station_id: "3610"
 
     # SWATER Überer Weißenbach
-    - name: Überer Weißenbach - Weißenbach am Attersee
-      entity_id: ueberer_weissenbach_weissenbach_am_attersee
+    - name: Äußerer Weißenbach - Weißenbach am Attersee
+      entity_id: aeusserer_weissenbach_weissenbach_am_attersee
       source:
         type: hydro_ooe
         options:
@@ -1065,12 +1059,50 @@ bgl_ts_sbg_laketemp:
         options:
           station_id: "6345"
 
-    # SWATER Wilder Innbach
-    - name: Wilder Innbach - RHB Hoeft Wilder Innbach
-      entity_id: wilder_innbach_rhb_hoeft_wilder_innbach
+    # SWATER Berndorfer Bach
+    - name: Berndorfer Bach - Elexlochen
+      entity_id: berndorfer_bach_elexlochen
       source:
         type: hydro_ooe
         options:
-          station_id: "3530"
+          station_id: "2122"
 
+    # SWATER Griesler Ache
+    - name: Griesler Ache - St. Lorenz
+      entity_id: griesler_ache_st_lorenz
+      source:
+        type: hydro_ooe
+        options:
+          station_id: "5050"
 
+    # SWATER Grünaubach
+    - name: Grünaubach - Grünau (Wändt)
+      entity_id: gruenaubach_gruenau_waendt
+      source:
+        type: hydro_ooe
+        options:
+          station_id: "6165"
+
+    # SWATER Laussabach
+    - name: Laussabach - Platzl
+      entity_id: laussabach_platzl
+      source:
+        type: hydro_ooe
+        options:
+          station_id: "8015"
+
+    # SWATER Rettenbach
+    - name: Rettenbach - Grabenbachbrücke
+      entity_id: rettenbach_grabenbachbruecke
+      source:
+        type: hydro_ooe
+        options:
+          station_id: "4415"
+
+    # SWATER Waldbach
+    - name: Waldbach - Waldbachstrub
+      entity_id: waldbach_waldbachstrub
+      source:
+        type: hydro_ooe
+        options:
+          station_id: "4150"
