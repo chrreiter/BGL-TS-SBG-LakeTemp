@@ -28,7 +28,7 @@ GKD_HTML = """
   <tbody><tr><td>08.08.2025 16:00</td><td>23,1</td></tr></tbody>
 </table></body></html>
 """
-ZRXP_URL = "https://data.ooe.gv.at/files/hydro/HDOOE_Export_WT.zrxp"
+ZRXP_URL = "https://www.land-oberoesterreich.gv.at/files/ogd/hydro/HDOOE_Export_WT.zrxp"
 
 
 class _EntityList:

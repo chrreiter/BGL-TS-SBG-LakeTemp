@@ -47,6 +47,7 @@ from .const import (
     DOMAIN,
     DEFAULT_SCAN_INTERVAL_SECONDS,
     DEFAULT_USER_AGENT,
+    HYDRO_OOE_ZRXP_URL,
     LakeConfig,
     LakeSourceType,
     SalzburgOGDOptions,
@@ -774,7 +775,7 @@ class HydroOoeDatasetCoordinator(BaseDatasetCoordinator):
 
         # Fetch file
         bytes_downloaded: int = 0
-        url = "https://data.ooe.gv.at/files/hydro/HDOOE_Export_WT.zrxp"
+        url = HYDRO_OOE_ZRXP_URL
         try:
             assert self._session is not None
             async with self._session.get(url, max_redirects=5) as resp:

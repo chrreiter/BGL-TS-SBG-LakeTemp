@@ -6,7 +6,7 @@ The Hydro OOE website is a JavaScript SPA and does not expose a stable public
 JSON API for scraping. Instead, the provider publishes a bulk export in ZRXP
 format containing water temperature series for all stations:
 
-    https://data.ooe.gv.at/files/hydro/HDOOE_Export_WT.zrxp
+    https://www.land-oberoesterreich.gv.at/files/ogd/hydro/HDOOE_Export_WT.zrxp
 
 This scraper downloads that bulk file and extracts the series for a specific
 station, selected by SANR (station number) or by a case-insensitive name
@@ -25,6 +25,7 @@ import aiohttp
 from aiohttp import ClientConnectorError, ClientResponseError
 import re
 
+from ..const import HYDRO_OOE_ZRXP_URL
 from ..mixins import AsyncSessionMixin
 from ..logging_utils import log_operation
 
@@ -326,7 +327,7 @@ class HydroOOEScraper(AsyncSessionMixin):
         """
 
         # Download bulk export
-        zrxp_url = "https://data.ooe.gv.at/files/hydro/HDOOE_Export_WT.zrxp"
+        zrxp_url = HYDRO_OOE_ZRXP_URL
         text = await self._fetch_text(zrxp_url)
 
         # Parse into station blocks and choose target

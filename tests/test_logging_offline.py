@@ -97,7 +97,7 @@ async def test_gkd_parse_error_logs_error(caplog) -> None:  # type: ignore[no-un
 @pytest.mark.asyncio
 async def test_hydro_success_emits_all_operation_logs(caplog) -> None:  # type: ignore[no-untyped-def]
     caplog.set_level(logging.DEBUG)
-    zrxp_url = "https://data.ooe.gv.at/files/hydro/HDOOE_Export_WT.zrxp"
+    zrxp_url = "https://www.land-oberoesterreich.gv.at/files/ogd/hydro/HDOOE_Export_WT.zrxp"
     zrxp_text = (
         "#ZRXPVERSION2300.100|*|ZRXPCREATORKiIOSystem.ZRXPV2R2_E|*| "
         "#SANR16579|*|SNAMEIrrsee / Zell am Moos|*|SWATERIrrsee|*|CNRWT|*|CNAMEWassertemperatur|*| "
@@ -122,7 +122,7 @@ async def test_hydro_success_emits_all_operation_logs(caplog) -> None:  # type: 
 @pytest.mark.asyncio
 async def test_hydro_parse_block_error_logs(caplog) -> None:  # type: ignore[no-untyped-def]
     caplog.set_level(logging.DEBUG)
-    zrxp_url = "https://data.ooe.gv.at/files/hydro/HDOOE_Export_WT.zrxp"
+    zrxp_url = "https://www.land-oberoesterreich.gv.at/files/ogd/hydro/HDOOE_Export_WT.zrxp"
     bad_text = "#SANR16579|*|SNAMEIrrsee|*| #TZUTC+1|*| RINVAL-777|*|"  # missing layout marker
 
     with aioresponses() as mocked:

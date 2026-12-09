@@ -3,7 +3,7 @@ from __future__ import annotations
 """Optional online test for Hydro OOE ZRXP download.
 
 This test performs a real HTTP request to the Hydro OOE bulk export
-(`https://data.ooe.gv.at/files/hydro/HDOOE_Export_WT.zrxp`) and parses
+(`https://www.land-oberoesterreich.gv.at/files/ogd/hydro/HDOOE_Export_WT.zrxp`) and parses
 the latest value for Irrsee (SANR 5005).
 
 By default, the test is skipped. To run it locally set RUN_ONLINE=1:

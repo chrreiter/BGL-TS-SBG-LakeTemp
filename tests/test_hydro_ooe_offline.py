@@ -17,7 +17,7 @@ from custom_components.bgl_ts_sbg_laketemp.scrapers.hydro_ooe import (
 )
 
 
-ZRXP_URL = "https://data.ooe.gv.at/files/hydro/HDOOE_Export_WT.zrxp"
+ZRXP_URL = "https://www.land-oberoesterreich.gv.at/files/ogd/hydro/HDOOE_Export_WT.zrxp"
 
 
 async def _fetch_latest(lake_cfg):  # type: ignore[no-untyped-def]
@@ -36,7 +36,7 @@ async def _fetch_latest(lake_cfg):  # type: ignore[no-untyped-def]
 # Expect: Latest reading has 23.1 at 2025-08-08 16:00 with TZ +01:00
 @pytest.mark.asyncio
 async def test_hydro_ooe_success_latest_from_json_series() -> None:
-    url = "https://data.ooe.gv.at/files/hydro/HDOOE_Export_WT.zrxp"
+    url = "https://www.land-oberoesterreich.gv.at/files/ogd/hydro/HDOOE_Export_WT.zrxp"
     raw = {
         "name": "Irrsee / Zell am Moos",
         "url": url,
@@ -119,7 +119,7 @@ async def test_hydro_ooe_name_based_selection_prefers_wt() -> None:
 # Expect: HttpError is raised
 @pytest.mark.asyncio
 async def test_hydro_ooe_http_404_raises() -> None:
-    url = "https://data.ooe.gv.at/files/hydro/HDOOE_Export_WT.zrxp"
+    url = "https://www.land-oberoesterreich.gv.at/files/ogd/hydro/HDOOE_Export_WT.zrxp"
     raw = {"name": "Irrsee", "url": url, "entity_id": "irrsee", "source": {"type": "hydro_ooe", "options": {"station_id": "5005"}}}
     validated = LAKE_SCHEMA(raw)
     lake_cfg = build_lake_config(validated)
@@ -136,7 +136,7 @@ async def test_hydro_ooe_http_404_raises() -> None:
 async def test_hydro_ooe_timeout_raises_network() -> None:
     import aiohttp
 
-    url = "https://data.ooe.gv.at/files/hydro/HDOOE_Export_WT.zrxp"
+    url = "https://www.land-oberoesterreich.gv.at/files/ogd/hydro/HDOOE_Export_WT.zrxp"
     raw = {"name": "Irrsee", "url": url, "entity_id": "irrsee", "source": {"type": "hydro_ooe", "options": {"station_id": "5005"}}}
     validated = LAKE_SCHEMA(raw)
     lake_cfg = build_lake_config(validated)
@@ -151,7 +151,7 @@ async def test_hydro_ooe_timeout_raises_network() -> None:
 # Expect: ParseError
 @pytest.mark.asyncio
 async def test_hydro_ooe_malformed_payload_raises_parse() -> None:
-    url = "https://data.ooe.gv.at/files/hydro/HDOOE_Export_WT.zrxp"
+    url = "https://www.land-oberoesterreich.gv.at/files/ogd/hydro/HDOOE_Export_WT.zrxp"
     # No SANR provided here so the test exercises parsing errors after a name match
     raw = {"name": "Irrsee", "url": url, "entity_id": "irrsee", "source": {"type": "hydro_ooe", "options": {}}}
     validated = LAKE_SCHEMA(raw)
@@ -168,7 +168,7 @@ async def test_hydro_ooe_malformed_payload_raises_parse() -> None:
 # Expect: NoDataError
 @pytest.mark.asyncio
 async def test_hydro_ooe_no_data_in_series_raises_nodata() -> None:
-    url = "https://data.ooe.gv.at/files/hydro/HDOOE_Export_WT.zrxp"
+    url = "https://www.land-oberoesterreich.gv.at/files/ogd/hydro/HDOOE_Export_WT.zrxp"
     raw = {"name": "Irrsee", "url": url, "entity_id": "irrsee", "source": {"type": "hydro_ooe", "options": {"station_id": "5005"}}}
     validated = LAKE_SCHEMA(raw)
     lake_cfg = build_lake_config(validated)

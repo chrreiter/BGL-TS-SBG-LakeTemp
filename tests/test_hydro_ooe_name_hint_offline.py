@@ -15,7 +15,7 @@ from custom_components.bgl_ts_sbg_laketemp.const import LAKE_SCHEMA, build_lake_
 from custom_components.bgl_ts_sbg_laketemp.scrapers.hydro_ooe import HydroOOEScraper
 
 
-ZRXP_URL = "https://data.ooe.gv.at/files/hydro/HDOOE_Export_WT.zrxp"
+ZRXP_URL = "https://www.land-oberoesterreich.gv.at/files/ogd/hydro/HDOOE_Export_WT.zrxp"
 
 
 async def _fetch_latest(lake_cfg):  # type: ignore[no-untyped-def]
