@@ -28,7 +28,7 @@ bgl_ts_sbg_laketemp:
           table_selector: null
 
     - name: Irrsee / Zell am Moos
-      url: "https://data.ooe.gv.at/files/hydro/HDOOE_Export_WT.zrxp"
+      url: "https://www.land-oberoesterreich.gv.at/files/ogd/hydro/HDOOE_Export_WT.zrxp"
       entity_id: irrsee_zell
       source:
         type: hydro_ooe

@@ -33,6 +33,10 @@ DEFAULT_USER_AGENT: Final[str] = (
     "(KHTML, like Gecko) Chrome/124.0 Safari/537.36"
 )
 
+# Hydro OÖ bulk ZRXP export (water temperature, all stations).
+# The former data.ooe.gv.at address now answers with a permanent redirect to this one.
+HYDRO_OOE_ZRXP_URL: Final[str] = "https://www.land-oberoesterreich.gv.at/files/ogd/hydro/HDOOE_Export_WT.zrxp"
+
 # Validation bounds
 MIN_SCAN_INTERVAL_SECONDS: Final[int] = 15
 MAX_SCAN_INTERVAL_SECONDS: Final[int] = 24 * 60 * 60  # 1 day

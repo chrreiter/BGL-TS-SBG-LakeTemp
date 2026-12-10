@@ -23,7 +23,7 @@ from custom_components.bgl_ts_sbg_laketemp.const import CONF_LAKES
 
 
 OGD_URL = "https://www.salzburg.gv.at/ogd/56c28e2d-8b9e-41ba-b7d6-fa4896b5b48b/Hydrografie%20Seen.txt"
-ZRXP_URL = "https://data.ooe.gv.at/files/hydro/HDOOE_Export_WT.zrxp"
+ZRXP_URL = "https://www.land-oberoesterreich.gv.at/files/ogd/hydro/HDOOE_Export_WT.zrxp"
 
 
 class _EntityList:

@@ -13,7 +13,7 @@ from custom_components.bgl_ts_sbg_laketemp.sensor import async_setup_platform
 from custom_components.bgl_ts_sbg_laketemp.const import CONF_LAKES
 
 
-HYDRO_URL = "https://data.ooe.gv.at/files/hydro/HDOOE_Export_WT.zrxp"
+HYDRO_URL = "https://www.land-oberoesterreich.gv.at/files/ogd/hydro/HDOOE_Export_WT.zrxp"
 
 
 def _zrxp_block(*, sanr: str, name: str, values: list[tuple[str, float]]) -> str:
