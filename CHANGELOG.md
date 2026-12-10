@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.2.1](https://github.com/chrreiter/BGL-TS-SBG-LakeTemp/compare/v0.2.0...v0.2.1) (2026-12-10)
+
+
+### Bug Fixes
+
+* use new Hydro OÖ export URL and sync example station lists ([#35](https://github.com/chrreiter/BGL-TS-SBG-LakeTemp/issues/35)) ([6572edb](https://github.com/chrreiter/BGL-TS-SBG-LakeTemp/commit/6572edb60d13de769db9c82073973e601d352ceb))
+
 ## [0.2.0](https://github.com/chrreiter/BGL-TS-SBG-LakeTemp/compare/v0.1.2...v0.2.0) (2026-11-26)
 
 
